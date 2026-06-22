@@ -48,7 +48,7 @@ const PolitykaPrywatnosci = () => {
                   <li>Dane kontaktowe (adres e-mail, numer telefonu)</li>
                   <li>Dane dotyczące płatności (w zakresie niezbędnym do realizacji transakcji)</li>
                   <li>Dane techniczne (adres IP, informacje o przeglądarce, pliki cookies)</li>
-                  <li>Dane o lokalizacji (przybliżona i dokładna lokalizacja urządzenia) – przetwarzane wyłącznie w aplikacji mobilnej Zwiedzaj Dolny Śląsk, za zgodą użytkownika</li>
+                  <li>Dane o lokalizacji (przybliżona i dokładna lokalizacja urządzenia, w tym dostęp do lokalizacji w tle) – przetwarzane wyłącznie w aplikacji mobilnej Zwiedzaj Dolny Śląsk, za zgodą użytkownika</li>
                 </ul>
               </section>
 
@@ -129,8 +129,16 @@ const PolitykaPrywatnosci = () => {
                   nawigacja, wyznaczanie tras zwiedzania oraz prezentowanie treści dopasowanych do miejsca,
                   w którym znajduje się użytkownik.
                 </p>
+                <p className="text-gray-700 leading-relaxed mb-3">
+                  Aplikacja korzysta również z dostępu do lokalizacji <strong>w tle</strong> (gdy aplikacja
+                  nie jest aktywnie używana lub jest zamknięta) wyłącznie w celu realizacji funkcji powiadomień
+                  o pobliskich atrakcjach (geofencing). Funkcja ta wykrywa, że użytkownik znalazł się w pobliżu
+                  punktu zainteresowania (POI) i wyświetla powiadomienie informujące o atrakcji znajdującej się
+                  w okolicy. Dostęp do lokalizacji w tle jest niezbędny do działania tej funkcji, ponieważ
+                  powiadomienia muszą być dostarczane również wtedy, gdy aplikacja nie jest otwarta.
+                </p>
                 <ul className="list-disc list-inside text-gray-700 space-y-2">
-                  <li>Dostęp do lokalizacji odbywa się wyłącznie po wyrażeniu zgody przez użytkownika w systemie operacyjnym urządzenia.</li>
+                  <li>Dostęp do lokalizacji, w tym do lokalizacji w tle, odbywa się wyłącznie po wyrażeniu odrębnej zgody przez użytkownika w systemie operacyjnym urządzenia (opcja „Zezwalaj zawsze").</li>
                   <li>Dane o lokalizacji są wykorzystywane na bieżąco do działania funkcji aplikacji i nie są wykorzystywane w celach marketingowych ani sprzedawane podmiotom trzecim.</li>
                   <li>Zgodę na dostęp do lokalizacji można w każdej chwili wycofać w ustawieniach uprawnień aplikacji w systemie urządzenia; wyłączenie lokalizacji może ograniczyć dostępność niektórych funkcji.</li>
                 </ul>
