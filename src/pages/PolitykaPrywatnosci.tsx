@@ -10,7 +10,7 @@ const PolitykaPrywatnosci = () => {
               Polityka Prywatności
             </CardTitle>
             <p className="text-center text-gray-600 mt-2">
-              Projekt Dawny Wrocław
+              Projekt Dawny Wrocław · aplikacja Zwiedzaj Dolny Śląsk
             </p>
           </CardHeader>
           <CardContent className="prose prose-gray max-w-none">
@@ -20,8 +20,9 @@ const PolitykaPrywatnosci = () => {
                   1. Informacje ogólne
                 </h2>
                 <p className="text-gray-700 leading-relaxed">
-                  Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony danych osobowych 
-                  użytkowników serwisu Projekt Dawny Wrocław, dostępnego pod adresem www.projektdawnywroclaw.pl.
+                  Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony danych osobowych
+                  użytkowników serwisu internetowego Projekt Dawny Wrocław, dostępnego pod adresem
+                  www.projektdawnywroclaw.pl, oraz aplikacji mobilnej Zwiedzaj Dolny Śląsk.
                 </p>
               </section>
 
@@ -47,6 +48,7 @@ const PolitykaPrywatnosci = () => {
                   <li>Dane kontaktowe (adres e-mail, numer telefonu)</li>
                   <li>Dane dotyczące płatności (w zakresie niezbędnym do realizacji transakcji)</li>
                   <li>Dane techniczne (adres IP, informacje o przeglądarce, pliki cookies)</li>
+                  <li>Dane o lokalizacji (przybliżona i dokładna lokalizacja urządzenia) – przetwarzane wyłącznie w aplikacji mobilnej Zwiedzaj Dolny Śląsk, za zgodą użytkownika</li>
                 </ul>
               </section>
 
@@ -58,6 +60,7 @@ const PolitykaPrywatnosci = () => {
                   <p><strong>Realizacja usług:</strong> Art. 6 ust. 1 lit. b) RODO - wykonanie umowy</p>
                   <p><strong>Obsługa płatności:</strong> Art. 6 ust. 1 lit. b) RODO - wykonanie umowy</p>
                   <p><strong>Komunikacja z użytkownikami:</strong> Art. 6 ust. 1 lit. f) RODO - prawnie uzasadniony interes</p>
+                  <p><strong>Funkcje lokalizacyjne aplikacji (wyświetlanie pobliskich atrakcji, nawigacja, trasy turystyczne):</strong> Art. 6 ust. 1 lit. a) RODO - zgoda (opcjonalnie)</p>
                   <p><strong>Marketing:</strong> Art. 6 ust. 1 lit. a) RODO - zgoda (opcjonalnie)</p>
                 </div>
               </section>
@@ -117,7 +120,25 @@ const PolitykaPrywatnosci = () => {
 
               <section>
                 <h2 className="text-xl font-semibold text-amber-800 mb-3">
-                  9. Bezpieczeństwo danych
+                  9. Dane o lokalizacji (aplikacja mobilna)
+                </h2>
+                <p className="text-gray-700 leading-relaxed mb-3">
+                  Aplikacja mobilna Zwiedzaj Dolny Śląsk może uzyskiwać dostęp do danych o lokalizacji
+                  urządzenia (przybliżonej oraz dokładnej/GPS) w celu świadczenia funkcji opartych na
+                  lokalizacji, takich jak wyświetlanie atrakcji turystycznych znajdujących się w pobliżu,
+                  nawigacja, wyznaczanie tras zwiedzania oraz prezentowanie treści dopasowanych do miejsca,
+                  w którym znajduje się użytkownik.
+                </p>
+                <ul className="list-disc list-inside text-gray-700 space-y-2">
+                  <li>Dostęp do lokalizacji odbywa się wyłącznie po wyrażeniu zgody przez użytkownika w systemie operacyjnym urządzenia.</li>
+                  <li>Dane o lokalizacji są wykorzystywane na bieżąco do działania funkcji aplikacji i nie są wykorzystywane w celach marketingowych ani sprzedawane podmiotom trzecim.</li>
+                  <li>Zgodę na dostęp do lokalizacji można w każdej chwili wycofać w ustawieniach uprawnień aplikacji w systemie urządzenia; wyłączenie lokalizacji może ograniczyć dostępność niektórych funkcji.</li>
+                </ul>
+              </section>
+
+              <section>
+                <h2 className="text-xl font-semibold text-amber-800 mb-3">
+                  10. Bezpieczeństwo danych
                 </h2>
                 <p className="text-gray-700 leading-relaxed">
                   Stosujemy odpowiednie środki techniczne i organizacyjne w celu ochrony danych osobowych 
@@ -127,7 +148,7 @@ const PolitykaPrywatnosci = () => {
 
               <section>
                 <h2 className="text-xl font-semibold text-amber-800 mb-3">
-                  10. Zmiany w Polityce Prywatności
+                  11. Zmiany w Polityce Prywatności
                 </h2>
                 <p className="text-gray-700 leading-relaxed">
                   Administrator zastrzega sobie prawo do wprowadzania zmian w niniejszej Polityce Prywatności. 
@@ -137,7 +158,7 @@ const PolitykaPrywatnosci = () => {
 
               <section>
                 <h2 className="text-xl font-semibold text-amber-800 mb-3">
-                  11. Kontakt
+                  12. Kontakt
                 </h2>
                 <p className="text-gray-700 leading-relaxed">
                   W sprawach dotyczących ochrony danych osobowych można kontaktować się pod adresem: 
@@ -149,7 +170,7 @@ const PolitykaPrywatnosci = () => {
 
               <div className="mt-8 p-4 bg-amber-50 rounded-lg">
                 <p className="text-sm text-gray-600 text-center">
-                  Polityka Prywatności obowiązuje od dnia 22 lipca 2025 roku.
+                  Polityka Prywatności obowiązuje od dnia 22 czerwca 2026 roku.
                 </p>
               </div>
             </div>
