@@ -112,9 +112,11 @@ const PolitykaPrywatnosci = () => {
                   8. Pliki cookies
                 </h2>
                 <p className="text-gray-700 leading-relaxed">
-                  Serwis wykorzystuje pliki cookies w celu zapewnienia prawidłowego funkcjonowania strony, 
-                  analizy ruchu oraz personalizacji treści. Użytkownik może zarządzać ustawieniami cookies 
-                  w swojej przeglądarce internetowej.
+                  Serwis wykorzystuje pliki cookies niezbędne do prawidłowego działania strony oraz — wyłącznie po wyrażeniu 
+                  zgody w banerze cookies — pliki cookies narzędzi analitycznych: Google Analytics 4 (Google Ireland Ltd.) 
+                  i Microsoft Clarity (Microsoft Ireland Operations Ltd.), służących do anonimowej analizy ruchu i sposobu 
+                  korzystania ze strony. Dane te nie są wykorzystywane do celów reklamowych. Zgodę można wycofać w każdej 
+                  chwili, usuwając dane witryny w przeglądarce (baner pojawi się ponownie) lub zarządzając cookies w swojej przeglądarce internetowej.
                 </p>
               </section>
 
